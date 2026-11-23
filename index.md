@@ -6,7 +6,14 @@ data structures, and databases, with a focus on secure design.
 *Coming in Module Seven.*
 
 ## Code Review
-*Coming in Module Two.*
+
+Before enhancing each artifact, I recorded a code review that walks through the original code of all three, analyzes it using a structured code review checklist, and explains the planned enhancements.
+
+[Watch the code review video](https://drive.google.com/file/d/1SDyRudsKZPdm6fXoIBTH2bvX7DXz8jEc/view?usp=sharing)
+
+- **Software Design and Engineering:** CS-360 Inventory App (Java, Android)
+- **Algorithms and Data Structures:** CS-300 ABCU Advising Program (C++)
+- **Databases:** CS-340 Grazioso Salvare Dashboard (Python, MongoDB)
 
 ## Enhancements
 
