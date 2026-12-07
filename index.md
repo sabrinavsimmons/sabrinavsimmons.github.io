@@ -35,9 +35,9 @@ I also strengthened security and reliability. I added a login lockout that block
 
 This enhancement demonstrates my ability to design maintainable software, apply a security mindset to authentication, and verify my work through testing.
 
-- [View the enhanced code](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts/tree/main/enhancement-one-software-design)
-- [View the original CS-360 project](https://github.com/sabrinavsimmons/CS-360-Mobile-Architecture-and-Programming)
-
+- [View the enhanced code](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts/tree/main/enhancement-one-software-design/enhanced)
+- [View the original code](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts/tree/main/enhancement-one-software-design/original)
+  
 ## Enhancement Two: Algorithms and Data Structures
 
 **Artifact:** ABCU Advising Program (C++), originally built for CS-300 Data Structures and Algorithms
