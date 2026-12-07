@@ -23,7 +23,7 @@ Before enhancing each artifact, I recorded a code review that walks through the 
 | Algorithms and Data Structures | CS-300 ABCU Advising Program (C++) | [Published](#enhancement-two-algorithms-and-data-structures) |
 | Databases | CS-340 Grazioso Salvare Dashboard (Python, MongoDB) | Completed; publishing soon |
 
-All original and enhanced code is in my [portfolio repository](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io).
+The original and enhanced code for each artifact is available in this site's [GitHub repository](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io).
 
 ## Enhancement One: Software Design and Engineering
 
