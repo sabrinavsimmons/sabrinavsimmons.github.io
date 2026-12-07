@@ -1,18 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- SMS: the app uses telephony when available but does not require it -->
-    <uses-feature
-        android:name="android.hardware.telephony"
-        android:required="false" />
+    <!-- Notifications: permission to show low-stock and zero-stock alerts on
+    this device. Android 13 and higher ask the user; older versions allow it
+    unless the user turns notifications off. The app no longer requests
+    SEND_SMS, so it cannot send text messages or read a phone number. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
-    <!-- SMS: permission to send low-stock and zero-stock text alerts -->
-    <uses-permission android:name="android.permission.SEND_SMS" />
-
-    <!-- Backups are off so the users table (password hashes and salts) and the
-    saved alert phone number never leave the device. allowBackup and
-    backup_rules cover Android 11 and lower; data_extraction_rules covers
-    Android 12 and higher. -->
+    <!-- Backups are off so the users table (password hashes and salts) never
+    leaves the device. allowBackup and backup_rules cover Android 11 and
+    lower; data_extraction_rules covers Android 12 and higher. -->
     <application
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -44,9 +41,8 @@
             android:name=".ItemDetailActivity"
             android:exported="false" />
         <activity
-            android:name=".SmsAlertsActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+            android:name=".StockAlertsActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

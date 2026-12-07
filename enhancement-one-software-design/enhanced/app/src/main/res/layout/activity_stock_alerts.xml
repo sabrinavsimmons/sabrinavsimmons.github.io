@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context=".SmsAlertsActivity">
+    tools:context=".StockAlertsActivity">
 
     <!-- Top app bar with back navigation -->
     <com.google.android.material.appbar.AppBarLayout
@@ -14,14 +14,14 @@
         android:layout_height="wrap_content">
 
         <com.google.android.material.appbar.MaterialToolbar
-            android:id="@+id/toolbarSms"
+            android:id="@+id/toolbarAlerts"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="?attr/colorPrimary"
             app:navigationContentDescription="@string/back_description"
             app:navigationIcon="@drawable/ic_arrow_back"
             app:navigationIconTint="?attr/colorOnPrimary"
-            app:title="@string/sms_title"
+            app:title="@string/alerts_title"
             app:titleTextColor="?attr/colorOnPrimary" />
     </com.google.android.material.appbar.AppBarLayout>
 
@@ -36,9 +36,9 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- Why the app needs SMS (shown before the system dialog) -->
+            <!-- Why the app needs notifications (shown before the system dialog) -->
             <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardSmsIntro"
+                android:id="@+id/cardAlertsIntro"
                 style="?attr/materialCardViewElevatedStyle"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -61,7 +61,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="12dp"
-                        android:text="@string/sms_intro_title"
+                        android:text="@string/alerts_intro_title"
                         android:textAppearance="?attr/textAppearanceTitleLarge"
                         android:textStyle="bold" />
 
@@ -69,14 +69,14 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:text="@string/sms_intro_body"
+                        android:text="@string/alerts_intro_body"
                         android:textAppearance="?attr/textAppearanceBodyMedium" />
 
                     <TextView
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:text="@string/sms_permission_note"
+                        android:text="@string/alerts_permission_note"
                         android:textAppearance="?attr/textAppearanceBodySmall"
                         android:textColor="?attr/colorOnSurfaceVariant" />
                 </LinearLayout>
@@ -116,17 +116,18 @@
             </com.google.android.material.card.MaterialCardView>
 
             <com.google.android.material.button.MaterialButton
-                android:id="@+id/buttonEnableSms"
+                android:id="@+id/buttonEnableAlerts"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:minHeight="56dp"
-                android:text="@string/enable_sms_button"
+                android:text="@string/enable_alerts_button"
                 app:icon="@drawable/ic_notifications"
                 app:iconGravity="textStart"
                 app:iconTint="?attr/colorOnPrimary" />
 
-            <!-- Alert settings group -->
+            <!-- Alert settings group: the phone number field was removed,
+                 because notifications stay on this device -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -135,30 +136,12 @@
                 android:textAppearance="?attr/textAppearanceLabelLarge"
                 android:textColor="?attr/colorOnSurfaceVariant" />
 
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/layoutPhone"
-                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:hint="@string/phone_label"
-                app:helperText="@string/phone_helper">
-
-                <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/editPhone"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:autofillHints="phone"
-                    android:imeOptions="actionDone"
-                    android:inputType="phone" />
-            </com.google.android.material.textfield.TextInputLayout>
-
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/buttonSendTest"
                 style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginTop="8dp"
                 android:minHeight="56dp"
                 android:text="@string/send_test_button" />
         </LinearLayout>

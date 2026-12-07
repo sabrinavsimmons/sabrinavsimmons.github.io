@@ -10,7 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 // Reads and writes inventory items in the items table (create, read, update, delete)
-public class ItemRepository {
+public class ItemRepository implements InventoryViewModel.Items {
 
     private static final String[] ITEM_COLUMNS = {
             ItemsTable.COLUMN_ID, ItemsTable.COLUMN_NAME, ItemsTable.COLUMN_QUANTITY
@@ -24,6 +24,7 @@ public class ItemRepository {
     }
 
     // Read: every item, sorted alphabetically for easy scanning
+    @Override
     public List<InventoryItem> getAllItems() {
         List<InventoryItem> items = new ArrayList<>();
         try (Cursor cursor = dbHelper.getReadableDatabase().query(
@@ -73,6 +74,7 @@ public class ItemRepository {
     }
 
     // Delete: returns true if exactly one item was removed
+   @Override
     public boolean deleteItem(long id) {
         int rows = dbHelper.getWritableDatabase().delete(
                 ItemsTable.TABLE_NAME, WHERE_ID, new String[]{String.valueOf(id)});
