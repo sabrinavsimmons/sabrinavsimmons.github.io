@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_sms_alerts"
+        android:icon="@drawable/ic_notifications"
+        android:title="@string/sms_alerts"
+        app:iconTint="?attr/colorOnPrimary"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_log_out"
+        android:icon="@drawable/ic_logout"
+        android:title="@string/log_out"
+        app:iconTint="?attr/colorOnPrimary"
+        app:showAsAction="ifRoom" />
+</menu>

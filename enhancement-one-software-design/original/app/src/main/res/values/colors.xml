@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="brand_blue">#1F4E79</color>
+    <color name="brand_blue_container">#D6E4F0</color>
+    <color name="brand_blue_on_container">#0B2540</color>
+
+    <!-- Attention (low stock) -->
+    <color name="amber">#F2A900</color>
+    <color name="amber_container">#FFF4D6</color>
+    <color name="amber_text">#8A5A00</color>
+
+    <!-- Error (delete, zero stock) -->
+    <color name="error_red">#B3261E</color>
+    <color name="error_container">#FDECEA</color>
+
+    <!-- Neutrals -->
+    <color name="background">#F7F9FC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="outline">#C4C9D0</color>
+
+    <!-- Surface containers (cards, fields, dialogs) -->
+    <color name="surface_container_low">#FFFFFF</color>
+    <color name="surface_container">#F1F4F8</color>
+    <color name="surface_container_high">#EBEFF4</color>
+    <color name="surface_container_highest">#E4E9EF</color>
+    <color name="surface_variant">#E1E5EB</color>
+
+    <color name="white">#FFFFFF</color>
+
+</resources>

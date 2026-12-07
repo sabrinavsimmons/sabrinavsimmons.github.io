@@ -1,0 +1,9 @@
+# Android and IDE files that should not be committed
+**/build/
+**/.gradle/
+**/.idea/
+**/.cxx/
+**/captures/
+**/local.properties
+*.iml
+.DS_Store
