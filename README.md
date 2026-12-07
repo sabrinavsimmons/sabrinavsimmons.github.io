@@ -46,3 +46,16 @@ Originally built for CS-340 Client/Server Development.
 - Added 24 automated tests; `database_enhancements.js` records every database change
 
 The password in the original notebook has been redacted for this public repository.
+
+## Narratives and Self-Assessment
+
+The `narratives` folder holds the Word documents for this ePortfolio:
+
+- [Professional Self-Assessment](narratives/Professional_Self-Assessment.docx)
+- [Enhancement One Narrative](narratives/Enhancement_One_Narrative.docx)
+- [Enhancement Two Narrative](narratives/Enhancement_Two_Narrative.docx)
+- [Enhancement Three Narrative](narratives/Enhancement_Three_Narrative.docx)
+
+## Code Review
+
+[Watch the code review video](https://drive.google.com/file/d/1SDyRudsKZPdm6fXoIBTH2bvX7DXz8jEc/view?usp=sharing), which walks through the original code of all three artifacts and the planned enhancements.
