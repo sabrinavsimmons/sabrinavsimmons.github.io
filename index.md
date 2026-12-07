@@ -73,6 +73,8 @@ To prove the value of the AVL tree instead of just claiming it, I benchmarked it
 
 With sorted input, which is realistic because data exported from another system is often already in order, the ordinary BST collapsed into a chain 10,000 levels tall, and searching it took 647 milliseconds. The AVL tree stayed 14 levels tall and searched the same keys in 2.37 milliseconds, about 270 times faster. With shuffled input, all three structures performed similarly, and the AVL tree's inserts were slightly slower because of its rotation work. That trade-off is the point of a balanced tree: it accepts a small, steady cost to guarantee it never reaches the worst case. The standard library's std::map was slightly faster still, which showed me how well optimized library structures are, and building my own tree taught me exactly what they do behind the scenes.
 
+Feedback on my first version of this enhancement suggested adding a table of benchmark results to show the improvement clearly, so I reran the benchmark in a Release build and added the results table above.
+
 This enhancement demonstrates my ability to design and evaluate data structures, measure performance instead of assuming it, and treat bad input data as a reliability and security concern.
 
 - [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-two-algorithms/enhanced)
@@ -96,6 +98,8 @@ The compound index made each rescue search examine only the records it returns:
 | Disaster | 4 | 36 | 4 |
 
 The biggest lesson was that a login in the code does not mean the database is protected. Security has to be checked at the server, not assumed from the code.
+
+Feedback on this enhancement confirmed that it met all expectations with no changes requested. Applying the lesson from my algorithms feedback, I presented the index results as a before-and-after table so the improvement is easy to see.
 
 This enhancement demonstrates my ability to secure a database with least privilege, validate untrusted input, design indexes based on measured results, and verify my work through testing.
 
