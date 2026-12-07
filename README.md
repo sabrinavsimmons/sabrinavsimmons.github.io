@@ -8,7 +8,7 @@ This repository hosts my SNHU Computer Science Capstone ePortfolio and all of it
 |---|---|---|---|
 | One | Software Design and Engineering | [enhanced](enhancement-one-software-design/enhanced) | [original](enhancement-one-software-design/original) |
 | Two | Algorithms and Data Structures | [enhanced](enhancement-two-algorithms/enhanced) | [original](enhancement-two-algorithms/original) |
-| Three | Databases | Coming soon | Coming soon |
+| Three | Databases | [enhanced](enhancement-three-databases/enhanced) | [original](enhancement-three-databases/original) |
 
 ## Enhancement One: Inventory App (Java, Android)
 
@@ -32,3 +32,15 @@ Originally built for CS-300 Data Structures and Algorithms.
 - Split the file loader into smaller functions and replaced magic numbers with named constants
 
 To run it, build `enhancement-two-algorithms/enhanced/ProjectTwo.cpp` with the header files in the same folder, then choose option 5 to run the benchmark.
+
+## Enhancement Three: Grazioso Salvare Dashboard (Python, MongoDB)
+
+Originally built for CS-340 Client/Server Development.
+
+- Enabled MongoDB access control with least-privilege accounts, including a read-only dashboard role
+- Moved credentials out of the code into a private settings file
+- Added allow-list validation that blocks NoSQL injection operators
+- Added a JSON Schema validator, a compound index, and a server-side aggregation pipeline
+- Added 24 automated tests; `database_enhancements.js` records every database change
+
+The password in the original notebook has been redacted for this public repository.
