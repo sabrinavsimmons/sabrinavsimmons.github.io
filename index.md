@@ -23,7 +23,7 @@ Before enhancing each artifact, I recorded a code review that walks through the 
 | Algorithms and Data Structures | CS-300 ABCU Advising Program (C++) | [Published](#enhancement-two-algorithms-and-data-structures) |
 | Databases | CS-340 Grazioso Salvare Dashboard (Python, MongoDB) | Completed; publishing soon |
 
-All enhanced code is in my [CS-499 Capstone Artifacts repository](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts).
+All original and enhanced code is in my [portfolio repository](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io).
 
 ## Enhancement One: Software Design and Engineering
 
@@ -35,8 +35,8 @@ I also strengthened security and reliability. I added a login lockout that block
 
 This enhancement demonstrates my ability to design maintainable software, apply a security mindset to authentication, and verify my work through testing.
 
-- [View the enhanced code](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts/tree/main/enhancement-one-software-design/enhanced)
-- [View the original code](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts/tree/main/enhancement-one-software-design/original)
+- [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-one-software-design/enhanced)
+- [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-one-software-design/original)
   
 ## Enhancement Two: Algorithms and Data Structures
 
@@ -59,8 +59,8 @@ With sorted input, which is realistic because data exported from another system 
 
 This enhancement demonstrates my ability to design and evaluate data structures, measure performance instead of assuming it, and treat bad input data as a reliability and security concern.
 
-- [View the enhanced code](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts/tree/main/enhancement-two-algorithms/enhanced)
-- [View the original code](https://github.com/sabrinavsimmons/CS-499-Capstone-Artifacts/tree/main/enhancement-two-algorithms/original)
+- [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-two-algorithms/enhanced)
+- [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-two-algorithms/original)
 
 ## Contact
 - [GitHub](https://github.com/sabrinavsimmons)
