@@ -21,7 +21,7 @@ Before enhancing each artifact, I recorded a code review that walks through the 
 |---|---|---|
 | Software Design and Engineering | CS-360 Inventory App (Java, Android) | [Published](#enhancement-one-software-design-and-engineering) |
 | Algorithms and Data Structures | CS-300 ABCU Advising Program (C++) | [Published](#enhancement-two-algorithms-and-data-structures) |
-| Databases | CS-340 Grazioso Salvare Dashboard (Python, MongoDB) | Completed; publishing soon |
+| Databases | CS-340 Grazioso Salvare Dashboard (Python, MongoDB) | [Published](#enhancement-three-databases) |
 
 The original and enhanced code for each artifact is available in this site's [GitHub repository](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io).
 
@@ -61,6 +61,31 @@ This enhancement demonstrates my ability to design and evaluate data structures,
 
 - [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-two-algorithms/enhanced)
 - [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-two-algorithms/original)
+
+## Enhancement Three: Databases
+
+**Artifact:** Grazioso Salvare Dashboard (Python, MongoDB), originally built for CS-340 Client/Server Development
+
+The original dashboard worked, but its database layer had serious gaps. The notebook stored the database password in plain text, the CRUD module passed any query straight to MongoDB, the collection had no rules for what a valid record looks like, and the server itself had access control turned off, so anyone on the machine could read, change, or delete every record without a password.
+
+For this enhancement, I enabled access control and created least-privilege accounts, so the dashboard now logs in with a read-only role that can only search the animals collection. I moved the credentials out of the code into a private settings file, added allow-list validation that blocks NoSQL injection operators such as $where, and added a JSON Schema validator after profiling the data, which revealed 18 numeric names, 36 whole-number ages, and one impossible negative age. I also added a compound index and moved the pie chart's breed counting into a server-side aggregation pipeline. Twenty-four automated tests confirmed every change against the live database.
+
+The compound index made each rescue search examine only the records it returns:
+
+| Rescue filter | Records returned | Examined before | Examined after |
+|---|---|---|---|
+| Water | 17 | 608 | 17 |
+| Mountain | 5 | 47 | 5 |
+| Disaster | 4 | 36 | 4 |
+
+The biggest lesson was that a login in the code does not mean the database is protected. Security has to be checked at the server, not assumed from the code.
+
+This enhancement demonstrates my ability to secure a database with least privilege, validate untrusted input, design indexes based on measured results, and verify my work through testing.
+
+*The password in the original notebook has been redacted for this public repository.*
+
+- [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-three-databases/enhanced)
+- [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-three-databases/original)
 
 ## Contact
 - [GitHub](https://github.com/sabrinavsimmons)
