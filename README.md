@@ -14,11 +14,13 @@ This repository hosts my SNHU Computer Science Capstone ePortfolio and all of it
 
 Originally built for CS-360 Mobile Architecture and Programming.
 
-- Refactored the login screen to the MVVM pattern with a ViewModel and LiveData
+- Refactored the login and inventory screens to the MVVM pattern with ViewModels and LiveData
+- Moved database work off the main thread
 - Added a shared input validator used across screens
 - Added a login lockout: 5 failed attempts locks the account for 5 minutes
 - Made the database upgrade safe, so existing user data is kept
-- Added 21 new unit tests
+- Replaced SMS alerts with on-device notifications, removing the SEND_SMS permission and stored phone number
+- Added 38 new unit tests
 
 To run it, open the `enhancement-one-software-design/enhanced` folder in Android Studio.
 
