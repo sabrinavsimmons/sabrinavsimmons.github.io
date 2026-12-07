@@ -1,4 +1,4 @@
-I am Sabrina Simmons, and I am completing my Bachelor of Science in Computer Science with a concentration in Information Security. I focus on building software that is secure, tested, and dependable. This ePortfolio, created for my CS 499 Computer Science Capstone, showcases three enhanced projects in software design and engineering, algorithms and data structures, and databases. Start with my professional self-assessment below, then explore each enhancement's original code, enhanced code, and full narrative.
+I am Sabrina Simmons, a computer science student specializing in information security, and I focus on building software that is secure, tested, and dependable. This ePortfolio, created for my CS 499 Computer Science Capstone, showcases three enhanced projects in software design and engineering, algorithms and data structures, and databases. Start with my professional self-assessment below, then explore each enhancement's original code, enhanced code, and full narrative.
 
 ## Professional Self-Assessment
 
