@@ -37,6 +37,7 @@ This enhancement demonstrates my ability to design maintainable software, apply 
 
 - [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-one-software-design/enhanced)
 - [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-one-software-design/original)
+- [Read the full narrative (Word document)](narratives/Enhancement_One_Narrative.docx)
   
 ## Enhancement Two: Algorithms and Data Structures
 
@@ -61,6 +62,7 @@ This enhancement demonstrates my ability to design and evaluate data structures,
 
 - [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-two-algorithms/enhanced)
 - [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-two-algorithms/original)
+- [Read the full narrative (Word document)](narratives/Enhancement_Two_Narrative.docx)
 
 ## Enhancement Three: Databases
 
@@ -86,6 +88,7 @@ This enhancement demonstrates my ability to secure a database with least privile
 
 - [View the enhanced code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-three-databases/enhanced)
 - [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-three-databases/original)
+- [Read the full narrative (Word document)](narratives/Enhancement_Three_Narrative.docx)
 
 ## Contact
 - [GitHub](https://github.com/sabrinavsimmons)
