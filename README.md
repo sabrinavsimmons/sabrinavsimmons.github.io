@@ -22,7 +22,13 @@ Originally built for CS-360 Mobile Architecture and Programming.
 - Replaced SMS alerts with on-device notifications, removing the SEND_SMS permission and stored phone number
 - Added 38 new unit tests
 
-To run it, open the `enhancement-one-software-design/enhanced` folder in Android Studio.
+To run it (Android Studio, with an emulator or device running Android 8.0 or later):
+
+1. In Android Studio, choose **File > Open** and select the `enhancement-one-software-design/enhanced` folder. Let Gradle finish syncing.
+2. Choose an emulator or a connected device, then click **Run**.
+3. On the login screen, tap **Create Account** and choose a password of at least 8 characters, then log in.
+4. Add a few items, then lower one item's quantity to 5 or less to trigger a stock alert. On the **Stock Alerts** screen (bell icon), tap **Enable Stock Alerts** to allow notifications.
+5. Run the unit tests by right-clicking the `com.cs360.inventoryapp (test)` package and choosing **Run Tests**, or from the `enhanced` folder with `sh gradlew test` on macOS or Linux, or `gradlew.bat test` on Windows.
 
 ## Enhancement Two: ABCU Advising Program (C++)
 
