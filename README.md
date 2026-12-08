@@ -33,7 +33,14 @@ Originally built for CS-300 Data Structures and Algorithms.
 - Benchmarked an ordinary BST, the AVL tree, and std::map on sorted and shuffled data
 - Split the file loader into smaller functions and replaced magic numbers with named constants
 
-To run it, build `enhancement-two-algorithms/enhanced/ProjectTwo.cpp` with the header files in the same folder, then choose option 5 to run the benchmark.
+To run it (any C++17 compiler, such as Visual Studio or g++):
+
+1. Build from the `enhancement-two-algorithms/enhanced` folder, for example with
+   `g++ -std=c++17 -O2 ProjectTwo.cpp -o advising`, or by adding the `.cpp` and header files to a Visual Studio project and building in **Release** mode for realistic benchmark timings.
+2. Run the program and choose **1**, then enter `CS 300 ABCU_Advising_Program_Input.csv` to load the 8 sample courses.
+3. Choose **2** to list the courses in order, **3** to look up one course and its prerequisites, or **4** to print a valid order for taking every course.
+4. To see cycle detection, choose **1** again and enter `cycle_test.csv`. The program flags CSCI500, CSCI600, and CSCI999 (which lists itself as a prerequisite) as circular and leaves them out of the course plan.
+5. Choose **5** to run the benchmark comparing an ordinary binary search tree, the AVL tree, and std::map on 1,000, 5,000, and 10,000 sorted and shuffled keys.
 
 ## Enhancement Three: Grazioso Salvare Dashboard (Python, MongoDB)
 
