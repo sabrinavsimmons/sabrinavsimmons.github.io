@@ -107,6 +107,18 @@ This enhancement demonstrates my ability to secure a database with least privile
 - [View the original code](https://github.com/sabrinavsimmons/sabrinavsimmons.github.io/tree/main/enhancement-three-databases/original)
 - [Read the full narrative (Word document)](narratives/Enhancement_Three_Narrative.docx)
 
+## Course Outcomes
+
+Each enhancement was planned around the five Computer Science program outcomes. The table below shows where each outcome is demonstrated in this ePortfolio.
+
+| Course Outcome | Where It Is Demonstrated |
+|---|---|
+| **1. Collaborative environments:** Employ strategies for building collaborative environments that enable diverse audiences to support organizational decision making | [Code Review](#code-review) video walking through all three artifacts, documented code with clear comments, and a README with step-by-step run instructions so another developer can build and test each project |
+| **2. Professional communication:** Design, develop, and deliver professional-quality oral, written, and visual communications | Code review video, three enhancement narratives, the [Professional Self-Assessment](#professional-self-assessment), results tables written for both technical and non-technical readers, and a site checked with the WAVE accessibility tool |
+| **3. Design and evaluate computing solutions:** Use algorithmic principles and computer science practices while managing design trade-offs | [Enhancement Two](#enhancement-two) AVL tree benchmark against a plain BST and std::map, Kahn's algorithm for prerequisite cycle detection, the notifications versus SMS trade-off in [Enhancement One](#enhancement-one), and the moderate validation level in [Enhancement Three](#enhancement-three) |
+| **4. Innovative techniques, skills, and tools:** Use well-founded techniques and tools to implement solutions that deliver value | MVVM with ViewModel and LiveData, automated unit tests in Java and Python, a MongoDB compound index measured with explain, and aggregation pipelines |
+| **5. Security mindset:** Anticipate adversarial exploits and software vulnerabilities to protect data and resources | Account lockout, removal of the SEND_SMS permission, private lock screen notifications, MongoDB access control with a least privilege read only role, query allow lists that block NoSQL injection, credentials kept out of source code, and redaction of a password found in the original notebook |
+
 ## Contact
 - [GitHub](https://github.com/sabrinavsimmons)
 - [LinkedIn](https://www.linkedin.com/in/sabrina-simmons-830095a1)
