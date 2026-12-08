@@ -47,6 +47,16 @@ Originally built for CS-340 Client/Server Development.
 
 The password in the original notebook has been redacted for this public repository.
 
+To run it (MongoDB 7 or later and Python 3):
+
+1. Restore the data, which also restores the index and schema validator:
+   `mongorestore --gzip --archive=enhancement-three-databases/data/aac_backup.gz`
+2. Create the accounts and role by running `mongosh enhancement-three-databases/enhanced/database_enhancements.js` (it asks for each password at a hidden prompt), then enable `security.authorization` in `mongod.conf` and restart MongoDB.
+3. Create a private settings file at `~/.aac.env` with two lines, `AAC_USER=aacreader` and `AAC_PASS=` followed by the password you chose, and limit it to your account with `chmod 600 ~/.aac.env`.
+4. Install the Python packages: `pip install -r enhancement-three-databases/enhanced/requirements.txt`
+5. Run the tests from the `enhanced` folder: `python3 test_crud.py`
+6. Open `ProjectTwoDashboard.ipynb` in Jupyter, run all cells, and open the dashboard link printed at the end.
+
 ## Narratives and Self-Assessment
 
 The `narratives` folder holds the Word documents for this ePortfolio:
