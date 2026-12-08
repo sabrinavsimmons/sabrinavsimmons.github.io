@@ -23,3 +23,13 @@
 .main-content a {
   color: #5b2d9e;
 }
+
+/* Accessibility: darker footer text and a fully opaque banner subtitle
+   so both meet the WCAG AA contrast ratio of 4.5:1 */
+.site-footer-credits {
+  color: #5f6b72;
+}
+
+.page-header .project-tagline {
+  opacity: 1;
+}
